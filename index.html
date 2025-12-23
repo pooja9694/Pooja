@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pooja S U | MERN Full-Stack Developer</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;}
+    body{
+      font-family:'Poppins',sans-serif;
+      background:#2a0f1e;
+      color:#fff;
+    }
+
+    /* NAVBAR */
+    nav{
+      position:fixed;
+      top:0;
+      width:100%;
+      background:#1e293b;
+      padding:15px 40px;
+      display:flex;
+      justify-content:center;
+      gap:30px;
+      z-index:1000;
+    }
+    nav a{
+      color:#cbd5f5;
+      text-decoration:none;
+      font-weight:500;
+      transition:0.3s;
+    }
+    nav a:hover{color:#38bdf8;}
+
+    /* HERO */
+    .hero{
+      height:100vh;
+      background:linear-gradient(to bottom,#334155,#0f172a);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      padding-top:80px;
+    }
+
+    .hero-card{
+      max-width:600px;
+    }
+
+    .profile-img{
+      width:160px;
+      height:160px;
+      border-radius:50%;
+      border:4px solid #38bdf8;
+      object-fit:cover;
+      margin-bottom:20px;
+    }
+
+    .hero h1{
+      font-size:2.6rem;
+      margin-bottom:10px;
+    }
+
+    .hero h1 span{color:#38bdf8;}
+
+    .hero p{
+      font-size:1.1rem;
+      color:#cbd5f5;
+      margin-bottom:25px;
+    }
+
+    .btn{
+      display:inline-block;
+      padding:12px 28px;
+      background:#38bdf8;
+      color:#0f172a;
+      border-radius:30px;
+      text-decoration:none;
+      font-weight:600;
+      transition:0.3s;
+    }
+    .btn:hover{background:#0ea5e9;}
+
+    /* RESPONSIVE */
+    @media(max-width:768px){
+      nav{flex-wrap:wrap;gap:15px;}
+      .hero h1{font-size:2rem;}
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="home">
+    <div class="hero-card">
+      <!-- Replace src with your photo -->
+      <img src="./Pooja.jpg" alt="Profile" class="profile-img">
+      <h1>Hello, I'm <span>Pooja S U</span></h1>
+      <p><h3>MERN Full-Stack Development</h3></p>
+      <p style="margin-bottom:10px; color:#e2e8f0;"><a href="https://linkedin.com/in/pooja-s-u-6569a8190" target="_blank" style="color:#38bdf8; text-decoration:none;">linkedin.com/in/pooja-s-u-6569a8190</a> | <a href="mailto:poosundar.96@gmail.com" style="color:#38bdf8; text-decoration:none;">poosundar.96@gmail.com</a></p>
+      <a href="#projects" class="btn">View My Work</a>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="hero" style="height:auto; padding:80px 20px;">
+    <div class="hero-card">
+      <h1>About Me</h1>
+      <p>I am an aspiring MERN Full-Stack Developer skilled in MongoDB, Express.js, React.js, and Node.js, with experience in building responsive web applications, REST APIs, and full-stack solutions and DevOps Engineer with hands-on experience in AWS, Linux, Git, and Docker.</p>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="hero" style="height:auto; padding:80px 20px; background:#020617;">
+    <div class="hero-card">
+      <h1>Skills</h1>
+      <ul>
+        <strong>
+            <li>Language: Java,Javascript,SQL</li>
+            <li>Frontend: HTML5, CSS3, Reactjs</li>
+            <li>Backend: Spring, REST APIs </li>
+            <li>Database: Oracle, SQL,MySQL, PL/SQL</li>
+            <li>Tools: Git, GitHub,Docker, Aws, S3</li>
+        </strong>
+    </ul>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="hero" style="height:auto; padding:80px 20px;">
+    <div class="hero-card">
+      <h1>Project</h1>
+      <p><strong>Developed a MERN full-stack web application using MongoDB, Express.js, React.js, and Node.js, focusing on scalable architecture and responsive user experience.</strong></p>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education" class="hero" style="height:auto; padding:80px 20px; background:#020617;">
+    <div class="hero-card">
+      <h1>Education</h1>
+      <ul>
+        <strong>
+            <li>B.E in Computer Science & Engineering (CGPA: 8.16)</li>
+            <li>M S Ramaiah Polytechnic (70.2%)</li>
+            <li>New Cambridge High School</li>
+        </strong>
+    </ul>
+    </div>
+  </section>
+
+  <!-- CERTIFICATION -->
+  <section id="contact" class="hero" style="height:auto; padding:80px 20px;">
+    <div class="hero-card">
+      <h1>Certification</h1>
+      <p> <strong>MERN Full-Stack Development Certification</strong></p>
+      <p><strong>DevOps Training Certification</strong></p>
+    </div>
+  </section>
+
+</body>
+</html>
